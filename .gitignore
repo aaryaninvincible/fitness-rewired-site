@@ -1,0 +1,8 @@
+# Ignore local secrets if you decide to create one
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

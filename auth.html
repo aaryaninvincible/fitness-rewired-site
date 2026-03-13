@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Fitness Rewired</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+  </head>
+  <body class="theme-dark page-shell" data-offer-popup="false">
+    <header class="navbar" id="top">
+      <div class="container nav-content">
+        <a href="index.html" class="brand"><span class="brand-mark">FR</span><span class="brand-text"><span class="brand-name">Fitness Rewired</span><span class="brand-tagline">Transformation Physique</span></span></a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a><a href="philosophy.html">Philosophy</a><a href="programs.html">Programs</a><a href="transformations.html">Transformations</a><a href="founders.html">Founders</a><a href="membership.html">Membership</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a><a href="cart.html">Cart <span class="cart-pill" data-cart-count>0</span></a><a href="auth.html" data-auth-link>Login</a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+      <div class="nav-mobile" aria-label="Mobile navigation">
+        <a href="index.html">Home</a><a href="philosophy.html">Philosophy</a><a href="programs.html">Programs</a><a href="transformations.html">Transformations</a><a href="founders.html">Founders</a><a href="membership.html">Membership</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a><a href="cart.html">Cart (<span data-cart-count>0</span>)</a><a href="auth.html" data-auth-link>Login</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero section"><div class="container"><p class="eyebrow">Account</p><h1>Login or Sign Up</h1><p>Use Firebase Authentication for secure account access.</p></div></section>
+      <section class="section">
+        <div class="container auth-wrap">
+          <div class="auth-tabs">
+            <button type="button" class="primary-btn primary-btn--small" data-auth-tab="login">Login</button>
+            <button type="button" class="secondary-btn primary-btn--small" data-auth-tab="signup">Sign Up</button>
+          </div>
+
+          <form id="login-form" class="auth-form is-active">
+            <div class="field-group"><label for="login-email">Email</label><input id="login-email" type="email" required /></div>
+            <div class="field-group"><label for="login-password">Password</label><input id="login-password" type="password" required /></div>
+            <button class="primary-btn" type="submit">Login</button>
+          </form>
+
+          <form id="signup-form" class="auth-form">
+            <div class="field-group"><label for="signup-email">Email</label><input id="signup-email" type="email" required /></div>
+            <div class="field-group"><label for="signup-password">Password</label><input id="signup-password" type="password" minlength="6" required /></div>
+            <button class="primary-btn" type="submit">Create Account</button>
+          </form>
+
+          <p id="auth-status" class="auth-status">Enter your credentials to continue.</p>
+          <div id="signed-in-box" class="auth-status" hidden>Signed in as <strong id="signed-in-email"></strong> <button id="sign-out-btn" class="secondary-btn primary-btn--small" type="button">Sign Out</button></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-bottom-row"><p>© <span id="year"></span> Fitness Rewired</p><p data-auth-status>Not signed in</p></div></footer>
+    <script src="script.js" defer></script>
+    <script src="site.js" defer></script>
+    <script src="firebase-config.js"></script>
+    <script type="module" src="firebase-auth.js"></script>
+  </body>
+</html>
+

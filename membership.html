@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership | Fitness Rewired</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+  </head>
+  <body class="theme-dark page-shell">
+    <header class="navbar" id="top">
+      <div class="container nav-content">
+        <a href="index.html" class="brand"><span class="brand-mark">FR</span><span class="brand-text"><span class="brand-name">Fitness Rewired</span><span class="brand-tagline">Transformation Physique</span></span></a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a><a href="philosophy.html">Philosophy</a><a href="programs.html">Programs</a><a href="transformations.html">Transformations</a><a href="founders.html">Founders</a><a href="membership.html">Membership</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a><a href="cart.html">Cart <span class="cart-pill" data-cart-count>0</span></a><a href="auth.html" data-auth-link>Login</a>
+        </nav>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+      <div class="nav-mobile" aria-label="Mobile navigation">
+        <a href="index.html">Home</a><a href="philosophy.html">Philosophy</a><a href="programs.html">Programs</a><a href="transformations.html">Transformations</a><a href="founders.html">Founders</a><a href="membership.html">Membership</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a><a href="cart.html">Cart (<span data-cart-count>0</span>)</a><a href="auth.html" data-auth-link>Login</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero section">
+        <div class="container">
+          <p class="eyebrow">Membership</p>
+          <h1>Coaching + Products Store</h1>
+          <p>Join a plan, then build your stack with coaching essentials and digital resources.</p>
+        </div>
+      </section>
+
+      <section class="section membership-layout">
+        <div class="container page-grid">
+          <article class="page-card"><h3>Basic</h3><p class="product-price">AED 149 / month</p><ul><li>3-day split</li><li>Bi-weekly check-ins</li><li>Email support</li></ul><a href="payment.html?plan=basic" class="primary-btn primary-btn--small">Choose Basic</a></article>
+          <article class="page-card"><h3>Pro</h3><p class="product-price">AED 249 / month</p><ul><li>4-5 day split</li><li>Weekly check-ins</li><li>Priority support</li></ul><a href="payment.html?plan=pro" class="primary-btn primary-btn--small">Choose Pro</a></article>
+          <article class="page-card"><h3>Elite</h3><p class="product-price">AED 449 / month</p><ul><li>Fully bespoke coaching</li><li>Unlimited adjustments</li><li>Direct messaging</li></ul><a href="payment.html?plan=elite" class="primary-btn primary-btn--small">Choose Elite</a></article>
+        </div>
+
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow">Shop</p>
+            <h2>Popular Products</h2>
+            <p class="section-subtext">Add products to cart and continue to checkout.</p>
+          </header>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <h3>Whey Isolate</h3>
+              <p>Fast-digesting protein for recovery and lean muscle support.</p>
+              <p class="product-price">AED 189.00</p>
+              <div class="store-actions">
+                <button class="primary-btn primary-btn--small" data-add-to-cart data-id="whey-isolate" data-name="Whey Isolate" data-price="189">Add To Cart</button>
+              </div>
+              <p class="inline-alert"></p>
+            </article>
+
+            <article class="product-card">
+              <h3>Creatine Monohydrate</h3>
+              <p>Daily performance support for power output and training volume.</p>
+              <p class="product-price">AED 99.00</p>
+              <div class="store-actions">
+                <button class="primary-btn primary-btn--small" data-add-to-cart data-id="creatine" data-name="Creatine Monohydrate" data-price="99">Add To Cart</button>
+              </div>
+              <p class="inline-alert"></p>
+            </article>
+
+            <article class="product-card">
+              <h3>Meal Prep Guide</h3>
+              <p>Digital recipe guide with macro-friendly meal templates.</p>
+              <p class="product-price">AED 59.00</p>
+              <div class="store-actions">
+                <button class="primary-btn primary-btn--small" data-add-to-cart data-id="meal-guide" data-name="Meal Prep Guide" data-price="59">Add To Cart</button>
+              </div>
+              <p class="inline-alert"></p>
+            </article>
+
+            <article class="product-card">
+              <h3>Resistance Band Kit</h3>
+              <p>Portable training kit for warm-ups and travel workouts.</p>
+              <p class="product-price">AED 129.00</p>
+              <div class="store-actions">
+                <button class="primary-btn primary-btn--small" data-add-to-cart data-id="band-kit" data-name="Resistance Band Kit" data-price="129">Add To Cart</button>
+              </div>
+              <p class="inline-alert"></p>
+            </article>
+          </div>
+          <div class="top-cta-row"><a href="cart.html" class="secondary-btn">Go To Cart</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container footer-bottom-row"><p>© <span id="year"></span> Fitness Rewired</p><p data-auth-status>Not signed in</p></div></footer>
+    <script src="script.js" defer></script>
+    <script src="site.js" defer></script>
+  </body>
+</html>
+

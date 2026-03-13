@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness Rewired | Transformation Physique</title>
+    <meta
+      name="description"
+      content="High-performance personal training with Fitness Rewired – transform your body, unlock your strength, and achieve elite fitness results."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pages.css" />
+  </head>
+  <body class="theme-dark">
+    <header class="navbar" id="top">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">FR</span>
+          <span class="brand-text">
+            <span class="brand-name">Fitness Rewired</span>
+            <span class="brand-tagline">Transformation Physique</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="philosophy.html">Philosophy</a>
+          <a href="programs.html">Programs</a>
+          <a href="transformations.html">Transformations</a>
+          <a href="founders.html">Founders</a>
+          <a href="membership.html">Membership</a>
+          <a href="insights.html">Insights</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html">Cart <span class="cart-pill" data-cart-count>0</span></a>
+          <a href="auth.html" data-auth-link>Login</a>
+        </nav>
+        <button
+          class="nav-cta primary-btn primary-btn--small"
+          type="button"
+          data-scroll-to="#pricing"
+        >
+          Start Training
+        </button>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="nav-mobile" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="philosophy.html">Philosophy</a>
+        <a href="programs.html">Programs</a>
+        <a href="transformations.html">Transformations</a>
+        <a href="founders.html">Founders</a>
+        <a href="membership.html">Membership</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+        <a href="auth.html" data-auth-link>Login</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="section hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal="fade-up">
+            <p class="eyebrow">Premium 1:1 Coaching • Online & In-Person</p>
+            <h1>Transform Your Body. Unlock Your Strength.</h1>
+            <p class="hero-subtext">
+              Personalized training programs designed to push your limits, sharpen your mindset,
+              and build the strongest version of you.
+            </p>
+            <div class="hero-actions">
+              <button
+                class="primary-btn"
+                type="button"
+                data-scroll-to="#pricing"
+              >
+                Start Training
+              </button>
+              <button
+                class="ghost-btn"
+                type="button"
+                data-scroll-to="#contact"
+              >
+                Book Free Consultation
+              </button>
+            </div>
+            <dl class="hero-stats" aria-label="Trainer performance statistics">
+              <div class="stat" data-reveal="fade-up" data-reveal-delay="100">
+                <dt>500+</dt>
+                <dd>Clients Trained</dd>
+              </div>
+              <div class="stat" data-reveal="fade-up" data-reveal-delay="200">
+                <dt>8+</dt>
+                <dd>Years Experience</dd>
+              </div>
+              <div class="stat" data-reveal="fade-up" data-reveal-delay="300">
+                <dt>1200+</dt>
+                <dd>Transformations</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="hero-media" data-reveal="fade-left">
+            <div class="hero-image-glass">
+              <img
+                src="hero-gym-workout.webp"
+                alt="Athlete lifting weights in a dark gym with neon accents"
+                loading="lazy"
+                class="hero-image"
+                data-nano-banana="ultra realistic gym workout, dark gym, neon green and blue lighting, athletic man and woman training, high contrast, professional fitness photography"
+              />
+              <div class="hero-float-card">
+                <p>Next-level performance coaching</p>
+                <span>Strength • Power • Precision</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section about" id="about">
+        <div class="container about-grid">
+          <div class="about-media" data-reveal="fade-right">
+            <div class="portrait-frame">
+              <img
+                src="trainer-portrait-fitness-rewired.webp"
+                alt="Portrait of fitness trainer Fitness Rewired in a dark gym"
+                loading="lazy"
+                data-nano-banana="portrait of male fitness trainer, ultra realistic, dark gym background, neon rim light, muscular, confident expression, professional headshot"
+              />
+            </div>
+          </div>
+          <div class="about-copy" data-reveal="fade-up">
+            <p class="eyebrow">Meet Your Coach</p>
+            <h2>Fitness Rewired – Transformation Physique</h2>
+            <p>
+              Fitness Rewired blends science-backed programming with elite athletic conditioning to help
+              everyday professionals perform like athletes. From fat loss to physique building,
+              every plan is engineered around your lifestyle, recovery, and long-term performance.
+            </p>
+            <p>
+              No copy-paste workouts. No crash diets. Just precise coaching, honest feedback, and
+              relentless accountability designed to unlock your full potential.
+            </p>
+            <div class="badge-grid" aria-label="Trainer specialties">
+              <span class="badge">Strength Training</span>
+              <span class="badge">Fat Loss</span>
+              <span class="badge">Bodybuilding</span>
+              <span class="badge">Nutrition Coaching</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programs Section -->
+      <section class="section programs" id="programs">
+        <div class="container">
+          <header class="section-header" data-reveal="fade-up">
+            <p class="eyebrow">Coaching Programs</p>
+            <h2>Programs Built Around Your Goals</h2>
+            <p class="section-subtext">
+              Choose the path that matches your mission. Each program is tailored, tracked, and
+              continually optimized using performance data.
+            </p>
+          </header>
+          <div class="card-grid">
+            <article class="program-card" data-reveal="fade-up">
+              <div class="program-icon program-icon--green">
+                <span>🔥</span>
+              </div>
+              <h3>Weight Loss Program</h3>
+              <p>
+                High-energy training plus nutrition guidance designed to melt fat, protect muscle,
+                and rebuild your relationship with food.
+              </p>
+              <ul class="program-features">
+                <li>Metabolic conditioning sessions</li>
+                <li>Calorie & macro blueprint</li>
+                <li>Weekly check-ins & adjustments</li>
+              </ul>
+              <button
+                class="secondary-btn"
+                type="button"
+                data-scroll-to="#pricing"
+              >
+                Learn More
+              </button>
+            </article>
+
+            <article class="program-card" data-reveal="fade-up" data-reveal-delay="100">
+              <div class="program-icon program-icon--blue">
+                <span>💪</span>
+              </div>
+              <h3>Muscle Gain Program</h3>
+              <p>
+                Smart hypertrophy programming focused on strength, symmetry, and progressive
+                overload without sacrificing joint health.
+              </p>
+              <ul class="program-features">
+                <li>Periodized strength blocks</li>
+                <li>Customized split & volume</li>
+                <li>Recovery & mobility protocols</li>
+              </ul>
+              <button
+                class="secondary-btn"
+                type="button"
+                data-scroll-to="#pricing"
+              >
+                Learn More
+              </button>
+            </article>
+
+            <article class="program-card" data-reveal="fade-up" data-reveal-delay="200">
+              <div class="program-icon program-icon--orange">
+                <span>🎯</span>
+              </div>
+              <h3>Personal Training</h3>
+              <p>
+                1:1 in-person coaching with real-time corrections, performance tracking, and
+                personalized intensity for every session.
+              </p>
+              <ul class="program-features">
+                <li>Technique & form coaching</li>
+                <li>Live performance tracking</li>
+                <li>On-the-spot adjustments</li>
+              </ul>
+              <button
+                class="secondary-btn"
+                type="button"
+                data-scroll-to="#pricing"
+              >
+                Learn More
+              </button>
+            </article>
+
+            <article class="program-card" data-reveal="fade-up" data-reveal-delay="300">
+              <div class="program-icon program-icon--purple">
+                <span>🌐</span>
+              </div>
+              <h3>Online Coaching</h3>
+              <p>
+                Remote coaching with app-based tracking, video feedback, and 24/7 support to keep
+                you accountable from anywhere.
+              </p>
+              <ul class="program-features">
+                <li>App-based training plans</li>
+                <li>Video form reviews</li>
+                <li>Direct chat support</li>
+              </ul>
+              <button
+                class="secondary-btn"
+                type="button"
+                data-scroll-to="#pricing"
+              >
+                Learn More
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transformation Results -->
+      <section class="section results" id="results">
+        <div class="container">
+          <header class="section-header" data-reveal="fade-up">
+            <p class="eyebrow">Transformation Results</p>
+            <h2>Real Transformations. Real Strength.</h2>
+            <p class="section-subtext">
+              See what’s possible when strategy, effort, and accountability come together. These
+              AI-powered examples mirror the level of change Fitness Rewired creates with dedicated clients.
+            </p>
+          </header>
+
+          <div class="results-grid">
+            <div class="comparison-slider" data-reveal="fade-right">
+              <div class="comparison-wrapper">
+                <img
+                  src="transformation-after-1.webp"
+                  alt="After transformation physique"
+                  loading="lazy"
+                  class="comparison-image comparison-image--after"
+                  data-nano-banana="fitness body transformation after, lean muscular physique, dark gym, neon lighting, ultra realistic"
+                />
+                <div class="comparison-overlay">
+                  <img
+                    src="transformation-before-1.webp"
+                    alt="Before transformation physique"
+                    loading="lazy"
+                    class="comparison-image comparison-image--before"
+                    data-nano-banana="fitness body transformation before, softer physique, same person, dark gym, ultra realistic"
+                  />
+                </div>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  class="comparison-range"
+                  aria-label="Drag to compare before and after transformation"
+                />
+                <div class="comparison-label comparison-label--left">Before</div>
+                <div class="comparison-label comparison-label--right">After</div>
+              </div>
+            </div>
+
+            <div class="results-copy" data-reveal="fade-left">
+              <ul class="results-list">
+                <li>
+                  <span class="results-highlight">12–16 Week Phases</span>
+                  Focused blocks that rebuild your foundation before ramping intensity and volume.
+                </li>
+                <li>
+                  <span class="results-highlight">Performance Metrics</span>
+                  Progress tracked via strength, conditioning, sleep, and stress—not just the scale.
+                </li>
+                <li>
+                  <span class="results-highlight">Lifestyle Integrated</span>
+                  Training synced with your work, travel, and recovery to keep results sustainable.
+                </li>
+              </ul>
+              <div class="results-gallery">
+                <img
+                  src="lifestyle-training-1.webp"
+                  alt="Athlete training with dumbbells in neon-lit gym"
+                  loading="lazy"
+                  data-nano-banana="fitness lifestyle photo, woman training with dumbbells, neon green accents, dark gym, ultra realistic"
+                />
+                <img
+                  src="lifestyle-training-2.webp"
+                  alt="Personal trainer coaching client on barbell squat"
+                  loading="lazy"
+                  data-nano-banana="personal trainer coaching client barbell squat, dark gym, neon blue, ultra realistic"
+                />
+                <img
+                  src="gym-equipment-texture-1.webp"
+                  alt="Close-up of gym equipment in dark neon environment"
+                  loading="lazy"
+                  data-nano-banana="gym equipment background texture, barbell and plates, dark gym, neon rim light, high contrast"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section class="section pricing" id="pricing">
+        <div class="container">
+          <header class="section-header" data-reveal="fade-up">
+            <p class="eyebrow">RATES</p>
+            <h2>The Protocols</h2>
+            <p class="section-subtext">
+              All rates are in AED. Every plan includes personalized programming, progress
+              tracking, and direct access to the Fitness Rewired team.
+            </p>
+          </header>
+
+          <div class="offer-banner" data-reveal="fade-up" data-reveal-delay="60">
+            <p class="offer-badge">Limited Time Sale</p>
+            <p class="offer-copy">
+              Save up to <strong>30%</strong> on selected plans this week and lock your current
+              rate for the first 3 months.
+            </p>
+          </div>
+
+          <div class="offer-marquee" aria-label="Special offers" data-reveal="fade-up" data-reveal-delay="90">
+            <div class="offer-marquee-track">
+              <span>Limited Time Sale • 30% Off Pro Plan • Free Onboarding Call • AED Pricing Locked • Start Today</span>
+              <span aria-hidden="true">Limited Time Sale • 30% Off Pro Plan • Free Onboarding Call • AED Pricing Locked • Start Today</span>
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card" data-reveal="fade-up">
+              <h3>Basic Plan</h3>
+              <p class="pricing-tagline">Foundations for lasting change.</p>
+              <p class="pricing-price">
+                <span class="pricing-currency">AED</span>149
+                <span class="pricing-duration">/ month</span>
+              </p>
+              <ul class="pricing-features">
+                <li>Custom 3-day training split</li>
+                <li>Macro & calorie targets</li>
+                <li>Bi-weekly progress check-ins</li>
+                <li>Email support</li>
+              </ul>
+              <button
+                class="primary-btn primary-btn--outline"
+                type="button"
+                data-payment-plan="basic"
+              >
+                Start Basic
+              </button>
+            </article>
+
+            <article class="pricing-card pricing-card--highlight" data-reveal="fade-up" data-reveal-delay="100">
+              <div class="pill pill--accent">Most Popular</div>
+              <h3>Pro Plan</h3>
+              <p class="pricing-tagline">Serious results, precision coaching.</p>
+              <p class="pricing-price">
+                <span class="pricing-currency">AED</span>249
+                <span class="pricing-duration">/ month</span>
+              </p>
+              <ul class="pricing-features">
+                <li>Custom 4–5 day training split</li>
+                <li>Advanced periodization</li>
+                <li>Weekly video check-ins</li>
+                <li>Form feedback & video reviews</li>
+                <li>Priority chat support</li>
+              </ul>
+              <button
+                class="primary-btn"
+                type="button"
+                data-payment-plan="pro"
+              >
+                Join Pro Coaching
+              </button>
+            </article>
+
+            <article class="pricing-card" data-reveal="fade-up" data-reveal-delay="200">
+              <h3>Elite Coaching</h3>
+              <p class="pricing-tagline">High-performance, fully bespoke.</p>
+              <p class="pricing-price">
+                <span class="pricing-currency">AED</span>449
+                <span class="pricing-duration">/ month</span>
+              </p>
+              <ul class="pricing-features">
+                <li>Unlimited programming adjustments</li>
+                <li>Live training session add-ons</li>
+                <li>In-depth lifestyle & stress mapping</li>
+                <li>24/7 direct message access</li>
+                <li>Competition & photoshoot prep available</li>
+              </ul>
+              <button
+                class="primary-btn primary-btn--outline"
+                type="button"
+                data-payment-plan="elite"
+              >
+                Apply for Elite
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section testimonials" id="testimonials">
+        <div class="container">
+          <header class="section-header" data-reveal="fade-up">
+            <p class="eyebrow">Client Stories</p>
+            <h2>What Athletes Say About Fitness Rewired</h2>
+          </header>
+
+          <div class="testimonial-layout">
+            <div class="testimonial-carousel" data-reveal="fade-right">
+              <div class="testimonial-track" aria-live="polite">
+                <article class="testimonial-card" data-index="0">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-1.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, woman, dark gym, neon lighting, ultra realistic"
+                    />
+                    <div>
+                      <h3>Sarah M.</h3>
+                      <p>Product Designer</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “Fitness Rewired reprogrammed how I think about training. I dropped 18lbs while getting
+                    stronger in every major lift. The accountability and structure are unmatched.”
+                  </p>
+                </article>
+
+                <article class="testimonial-card" data-index="1">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-2.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, man, beard, dark gym, neon blue, ultra realistic"
+                    />
+                    <div>
+                      <h3>Daniel K.</h3>
+                      <p>Software Engineer</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “The Pro Plan gave me a clear structure that finally fit my work schedule.
+                    Strength up, stress down, and I feel athletic again for the first time in years.”
+                  </p>
+                </article>
+
+                <article class="testimonial-card" data-index="2">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-3.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, woman, ponytail, dark gym, neon orange, ultra realistic"
+                    />
+                    <div>
+                      <h3>Ashley R.</h3>
+                      <p>Entrepreneur</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “Fitness Rewired helped me prep for a brand photoshoot in 12 weeks. The attention to detail
+                    in nutrition and training was next-level.”
+                  </p>
+                </article>
+
+                <article class="testimonial-card" data-index="3">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-1.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, middle eastern man, dark gym, dramatic light, ultra realistic"
+                    />
+                    <div>
+                      <h3>Omar A.</h3>
+                      <p>Sales Director</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “I joined for fat loss but stayed for performance. In 16 weeks I dropped 11kg,
+                    improved my sleep, and hit personal bests across compound lifts.”
+                  </p>
+                </article>
+
+                <article class="testimonial-card" data-index="4">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-2.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, athletic woman, dark gym with blue lights, ultra realistic"
+                    />
+                    <div>
+                      <h3>Hana L.</h3>
+                      <p>Marketing Lead</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “The Elite structure removed all guesswork. Programming, nutrition, recovery,
+                    everything was personalized and my physique changed fast without burnout.”
+                  </p>
+                </article>
+
+                <article class="testimonial-card" data-index="5">
+                  <div class="testimonial-profile">
+                    <img
+                      src="client-transformation-3.webp"
+                      alt="Client portrait"
+                      loading="lazy"
+                      data-nano-banana="fitness client portrait, smiling man in gym, cinematic lighting, ultra realistic"
+                    />
+                    <div>
+                      <h3>Rohit P.</h3>
+                      <p>Founder</p>
+                    </div>
+                  </div>
+                  <div class="testimonial-rating" aria-label="5 star rating">
+                    ★★★★★
+                  </div>
+                  <p class="testimonial-quote">
+                    “I travel constantly, and this is the first plan that actually adapted to my
+                    schedule. I’m leaner, stronger, and way more consistent now.”
+                  </p>
+                </article>
+              </div>
+              <div class="testimonial-controls">
+                <button
+                  class="carousel-btn"
+                  type="button"
+                  aria-label="Previous testimonial"
+                  data-carousel-prev
+                >
+                  ←
+                </button>
+                <button
+                  class="carousel-btn"
+                  type="button"
+                  aria-label="Next testimonial"
+                  data-carousel-next
+                >
+                  →
+                </button>
+              </div>
+            </div>
+
+            <!-- BMI Calculator -->
+            <aside class="bmi-widget" aria-label="BMI calculator" data-reveal="fade-left">
+              <h3>BMI Calculator</h3>
+              <p>Get a quick snapshot of where you are today.</p>
+              <form class="bmi-form">
+                <div class="field-group">
+                  <label for="bmi-height">Height (cm)</label>
+                  <input
+                    id="bmi-height"
+                    name="height"
+                    type="number"
+                    min="80"
+                    max="250"
+                    inputmode="decimal"
+                    required
+                  />
+                </div>
+                <div class="field-group">
+                  <label for="bmi-weight">Weight (kg)</label>
+                  <input
+                    id="bmi-weight"
+                    name="weight"
+                    type="number"
+                    min="25"
+                    max="250"
+                    inputmode="decimal"
+                    required
+                  />
+                </div>
+                <button class="primary-btn primary-btn--small" type="submit">
+                  Calculate BMI
+                </button>
+              </form>
+              <div class="bmi-result" aria-live="polite">
+                <p class="bmi-value">BMI —</p>
+                <p class="bmi-category">Enter your details to calculate.</p>
+              </div>
+              <p class="bmi-disclaimer">
+                BMI is a general guideline and doesn’t account for muscle mass. Fitness Rewired uses more
+                precise metrics in coaching.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Instagram Feed -->
+      <section class="section instagram" id="instagram">
+        <div class="container">
+          <header class="section-header" data-reveal="fade-up">
+            <p class="eyebrow">Instagram Feed</p>
+            <h2>Train With Me Daily</h2>
+            <p class="section-subtext">
+              A snapshot of workouts, coaching moments, and behind-the-scenes content from the gym
+              floor.
+            </p>
+          </header>
+
+          <div class="instagram-grid">
+            <article class="insta-card" data-reveal="fade-up">
+              <img
+                src="insta-gym-deadlift.webp"
+                alt="Trainer coaching client on deadlift"
+                loading="lazy"
+                data-nano-banana="personal trainer coaching deadlift, dark gym, neon green, ultra realistic"
+              />
+              <div class="insta-overlay">
+                <span>@fitnessrewired</span>
+                <p>“Technique first. Load second. Confidence always.”</p>
+              </div>
+            </article>
+
+            <article class="insta-card" data-reveal="fade-up" data-reveal-delay="80">
+              <img
+                src="insta-group-training.webp"
+                alt="Group training session in neon gym"
+                loading="lazy"
+                data-nano-banana="small group fitness training, neon blue and orange lights, dark gym, ultra realistic"
+              />
+              <div class="insta-overlay">
+                <span>@fitnessrewired</span>
+                <p>“Surround yourself with people who demand more from you.”</p>
+              </div>
+            </article>
+
+            <article class="insta-card" data-reveal="fade-up" data-reveal-delay="160">
+              <img
+                src="insta-barbell-grip.webp"
+                alt="Close up of hand gripping barbell"
+                loading="lazy"
+                data-nano-banana="close up hand gripping barbell, chalk, dark gym, neon orange, high contrast"
+              />
+              <div class="insta-overlay">
+                <span>@fitnessrewired</span>
+                <p>“The bar doesn’t care about excuses—only effort.”</p>
+              </div>
+            </article>
+
+            <article class="insta-card" data-reveal="fade-up" data-reveal-delay="240">
+              <img
+                src="insta-workout-plan.webp"
+                alt="Trainer writing workout plan on whiteboard"
+                loading="lazy"
+                data-nano-banana="trainer writing workout plan, dark gym with neon lights, ultra realistic"
+              />
+              <div class="insta-overlay insta-overlay--simple">
+                <span>@fitnessrewired</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call To Action -->
+      <section class="section cta" id="cta">
+        <div class="container cta-layout" data-reveal="fade-up">
+          <div class="cta-copy">
+            <h2>Your strongest self starts today.</h2>
+            <p>
+              Stop guessing in the gym. Step into a plan that’s engineered around your life, your
+              goals, and your next level.
+            </p>
+          </div>
+          <button
+            class="primary-btn primary-btn--glow"
+            type="button"
+            data-scroll-to="#contact"
+          >
+            Join Now
+          </button>
+        </div>
+      </section>
+
+      <!-- Contact / Footer CTA -->
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy" data-reveal="fade-right">
+            <p class="eyebrow">Free Strategy Call</p>
+            <h2>Apply for Coaching with Fitness Rewired</h2>
+            <p>
+              Share a few details below. Our team will review your goals and respond within 24 hours
+              with next steps.
+            </p>
+            <ul class="contact-highlights">
+              <li>No spam. No pressure.</li>
+              <li>Honest feedback on your goals.</li>
+              <li>Clear roadmap for your first 90 days.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form" data-reveal="fade-left">
+            <div class="field-group">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field-grid">
+              <div class="field-group">
+                <label for="goal">Primary Goal</label>
+                <select id="goal" name="goal" required>
+                  <option value="">Select your goal</option>
+                  <option value="fat-loss">Fat Loss</option>
+                  <option value="muscle-gain">Muscle Gain</option>
+                  <option value="performance">Performance</option>
+                  <option value="recomposition">Body Recomposition</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="experience">Training Experience</label>
+                <select id="experience" name="experience" required>
+                  <option value="">Select level</option>
+                  <option value="beginner">Beginner</option>
+                  <option value="intermediate">Intermediate</option>
+                  <option value="advanced">Advanced</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="message">Tell Fitness Rewired about your current routine</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Where are you now, and what does success look like for you?"
+              ></textarea>
+            </div>
+            <button class="primary-btn primary-btn--full" type="submit">
+              Request Coaching Details
+            </button>
+            <p class="form-footnote">
+              By submitting, you agree to be contacted about coaching. No automated spam—just a
+              real response from Fitness Rewired.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark">FR</span>
+            <span class="brand-text">
+              <span class="brand-name">Fitness Rewired</span>
+              <span class="brand-tagline">Transformation Physique</span>
+            </span>
+          </div>
+          <p>
+            Premium coaching for high-performers who want to move, look, and live like athletes.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3>Navigate</h3>
+          <a href="index.html">Home</a>
+          <a href="philosophy.html">Philosophy</a>
+          <a href="programs.html">Programs</a>
+          <a href="membership.html">Membership</a>
+          <a href="insights.html">Insights</a>
+        </nav>
+
+        <div class="footer-contact" id="footer-contact">
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:hello@fitnessrewired.com">hello@fitnessrewired.com</a></p>
+          <p>Location: Downtown Performance Lab</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram">
+              <span class="icon-circle">IG</span>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <span class="icon-circle">TT</span>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <span class="icon-circle">YT</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <h3>Training Intel</h3>
+          <p>Get high-signal training insights and performance tips in your inbox.</p>
+          <form class="newsletter-form">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <div class="newsletter-row">
+              <input
+                id="newsletter-email"
+                name="newsletter-email"
+                type="email"
+                placeholder="you@example.com"
+                required
+              />
+              <button class="primary-btn primary-btn--small" type="submit">
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-row">
+          <p>© <span id="year"></span> Fitness Rewired. All rights reserved.</p>
+          <p data-auth-status>Not signed in</p>
+          <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="stripe-config.js"></script>
+    <script src="script.js" defer></script>
+    <script src="site.js" defer></script>
+  </body>
+</html>
+
+
